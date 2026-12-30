@@ -1,32 +1,81 @@
-# Ankit Kumar — Developer Portfolio
+# 👨‍💻 Ankit Kumar — Developer Portfolio
 
-A responsive React + Vite portfolio with a warm editorial visual direction.
+**Building useful things for the web.**
 
-## Included
-- Warm off-white, charcoal and terracotta palette
-- Responsive navigation and layouts
-- About, selected work, skills, experience, education and contact sections
-- Subtle entrance animation and hover states
-- GitHub, LinkedIn, email and project links
+My personal portfolio, showcasing my projects, technical skills, internship experience and education.
 
-## Run locally
+🔗 **[View Live Portfolio](https://ankit-modified-portfolio.onrender.com)**
+
+---
+
+## ✨ Sections
+
+- **About** — Who I am and what I enjoy building.
+- **Projects** — Selected work with source code and live links.
+- **Technical Skills** — Frontend, backend, database and tools.
+- **Soft Skills** — Strengths beyond code.
+- **Experience & Education** — My internship and degree.
+- **Contact** — Email, GitHub and LinkedIn.
+
+The site is responsive, with a mobile menu and smooth animations.
+
+---
+
+## 🛠️ Built With
+
+- React.js
+- Vite
+- CSS3
+- Framer Motion
+- Lucide React
+
+---
+
+## 🚀 Featured Projects
+
+| Project | About | Links |
+|---|---|---|
+| **CodeDock** | AI-assisted browser code editor with live preview | [Live](https://codedock-wxz7.onrender.com) · [Code](https://github.com/ankitkumar-dev07/codedock) |
+| **Finora AI** | Personal finance management application | [Live](https://expense-1-lim1.onrender.com) · [Code](https://github.com/ankitkumar-dev07/expense-) |
+
+---
+
+## ⚙️ Run Locally
+
 ```bash
+git clone https://github.com/ankitkumar-dev07/ankit-modified-portfolio.git
+cd ankit-modified-portfolio
 npm install
 npm run dev
 ```
 
-## Production build
-```bash
-npm run build
-npm run preview
+Open the URL shown in the terminal, usually http://localhost:5173.
+
+---
+
+## 📁 Project Structure
+
+```text
+├── src/
+│   ├── main.jsx      # Content and components
+│   └── styles.css    # Design and responsive layout
+├── index.html
+└── package.json
 ```
 
-## Before publishing
-1. Review the project descriptions and live demo URLs.
-2. Add a real profile photo only if you want one; this design currently uses a typographic monogram.
-3. Confirm the email address and internship dates.
-4. Deploy the `dist` folder as a Render Static Site or use the repository's Vite build settings:
-   - Build command: `npm install && npm run build`
-   - Publish directory: `dist`
+---
 
-This is a frontend-only portfolio. A backend is not required for the current contact-by-email setup.
+## 🌐 Deployment
+
+Deployed as a **Render Static Site**.
+
+- **Build Command:** `npm install && npm run build`
+- **Publish Directory:** `dist`
+
+---
+
+## 🤝 Connect
+
+- **GitHub:** [ankitkumar-dev07](https://github.com/ankitkumar-dev07)
+- **LinkedIn:** [ankitkumar-da](https://www.linkedin.com/in/ankitkumar-da/)
+- **Email:** ak7543796@gmail.com
